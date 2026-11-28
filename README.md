@@ -88,7 +88,7 @@ All published versions are available in the repository **Releases** section.
 
 No explicit license is currently provided in this repository.
 
-If you intend to use this software commercially or redistribute it, please contact the repository owner.
+If you intend to use this software commercially, please contact the repository owner.
 
 ---
 
