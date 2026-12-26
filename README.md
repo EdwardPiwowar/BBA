@@ -88,7 +88,7 @@ All published versions are available in the repository **Releases** section.
 
 No explicit license is currently provided in this repository.
 
-If you intend to use this software commercially, please contact the repository owner.
+Licensing terms are contained in the LICENSING.md file.
 
 ---
 
